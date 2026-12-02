@@ -1,0 +1,12 @@
+# Yenify is a single self-contained static HTML page (inline CSS/JS),
+# so there is no framework, package manager, or build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page lives at /yenify.html and there is no index.html,
+# so serve it at the site root without renaming the file.
+[[redirects]]
+  from = "/"
+  to = "/yenify.html"
+  status = 200
